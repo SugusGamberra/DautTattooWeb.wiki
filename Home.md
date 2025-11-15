@@ -10,16 +10,21 @@ A simple website for my bestie Daut :3
 
 Showcasing Daut's tattoo artistry with a clean and responsive web presence.
 
+<p align="center">
 _Transforming Artistry Into Seamless Experiences_
 
 ![License](https://img.shields.io/github/license/SugusGamberra/DautTattooWeb)
 ![GitHub stars](https://img.shields.io/github/stars/SugusGamberra/DautTattooWeb?style=social)
 ![GitHub forks](https://img.shields.io/github/forks/SugusGamberra/DautTattooWeb?style=social)
+
 ![GitHub issues](https://img.shields.io/github/issues/SugusGamberra/DautTattooWeb)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/SugusGamberra/DautTattooWeb)
-![GitHub last commit](https://img.shields.io/github/last-commit/SugusGamberra/DautTattooWeb)
 
-![CSS](https://img.shields.io/badge/css-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![GitHub last commit](https://img.shields.io/github/last-commit/SugusGamberra/DautTattooWeb?style=flat&logo=git&logoColor=white&color=0080ff)
+
+_Built with the tools and technologies:_
+
+![Express](https://img.shields.io/badge/Express-000000.svg?style=flat&logo=Express&logoColor=white) ![JSON](https://img.shields.io/badge/JSON-000000.svg?style=flat&logo=JSON&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-000000.svg?style=flat&logo=Markdown&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837.svg?style=flat&logo=npm&logoColor=white) ![pug](https://img.shields.io/badge/Pug-A86454.svg?style=flat&logo=Pug&logoColor=white) ![.env](https://img.shields.io/badge/.ENV-ECD53F.svg?style=flat&logo=dotenv&logoColor=black) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=flat&logo=JavaScript&logoColor=black) ![nodemon](https://img.shields.io/badge/Nodemon-76D04B.svg?style=flat&logo=Nodemon&logoColor=white) ![swiper](https://img.shields.io/badge/Swiper-6332F6.svg?style=flat&logo=Swiper&logoColor=white)  </p>
 
 ## 📋 Table of Contents
 
