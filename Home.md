@@ -54,7 +54,7 @@ Showcasing Daut's tattoo artistry with a clean and responsive web presence.
 
 Daut Tattoo's Web is a powerful web application framework tailored for tattoo studios, enabling seamless management of appointments, artist portfolios, and client interactions. Built on Express.js, it provides a solid foundation for developing dynamic, content-rich websites with ease.
 
-## ✨ Features
+## Features
 
 This project simplifies the development of tattoo studio websites by offering a structured architecture that handles server setup, routing, and content delivery. The core features include:
 
@@ -65,7 +65,7 @@ This project simplifies the development of tattoo studio websites by offering a 
 - 🌐  **🔗 Modular Architecture:**:  Provides a scalable foundation for future feature integrations and customizations.
 
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please follow these steps:
 
@@ -75,7 +75,7 @@ Contributions are welcome! Please follow these steps:
 4. 📤 Push to the branch (git push origin feature/AmazingFeature)
 5. 🔃 Open a Pull Request
 
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
@@ -87,11 +87,11 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - ❌ Liability
 - ❌ Warranty
 
-## 💬 Support
+## Support
 
 - 📧 **Email**: sugusgamberra@gmail.com
 - 🐛 **Issues**: [GitHub Issues](https://github.com/SugusGamberra/DautTattooWeb/issues)
 
-## 🙏 Acknowledgments
+## Acknowledgments
 
 - 🎨 **Design inspiration**: I got inspo from Daut's artwork! I quickly visualized its style!
