@@ -10,21 +10,36 @@ A simple website for my bestie Daut :3
 
 Showcasing Daut's tattoo artistry with a clean and responsive web presence.
 
+<p align="center"><i>Transforming Artistry Into Seamless Experiences</i></p>
+
 <p align="center">
-_Transforming Artistry Into Seamless Experiences_
+  <img src="https://img.shields.io/github/license/SugusGamberra/DautTattooWeb" />
+  <img src="https://img.shields.io/github/stars/SugusGamberra/DautTattooWeb?style=social" />
+  <img src="https://img.shields.io/github/forks/SugusGamberra/DautTattooWeb?style=social" />
+</p>
 
-![License](https://img.shields.io/github/license/SugusGamberra/DautTattooWeb)
-![GitHub stars](https://img.shields.io/github/stars/SugusGamberra/DautTattooWeb?style=social)
-![GitHub forks](https://img.shields.io/github/forks/SugusGamberra/DautTattooWeb?style=social)
+<p align="center">
+  <img src="https://img.shields.io/github/issues/SugusGamberra/DautTattooWeb" />
+  <img src="https://img.shields.io/github/issues-pr/SugusGamberra/DautTattooWeb" />
+</p>
 
-![GitHub issues](https://img.shields.io/github/issues/SugusGamberra/DautTattooWeb)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/SugusGamberra/DautTattooWeb)
+<p align="center">
+  <img src="https://img.shields.io/github/last-commit/SugusGamberra/DautTattooWeb?style=flat&logo=git&logoColor=white&color=0080ff" />
+</p>
 
-![GitHub last commit](https://img.shields.io/github/last-commit/SugusGamberra/DautTattooWeb?style=flat&logo=git&logoColor=white&color=0080ff)
+<p align="center"><i>Built with the tools and technologies:</i></p>
 
-_Built with the tools and technologies:_
-
-![Express](https://img.shields.io/badge/Express-000000.svg?style=flat&logo=Express&logoColor=white) ![JSON](https://img.shields.io/badge/JSON-000000.svg?style=flat&logo=JSON&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-000000.svg?style=flat&logo=Markdown&logoColor=white) ![npm](https://img.shields.io/badge/npm-CB3837.svg?style=flat&logo=npm&logoColor=white) ![pug](https://img.shields.io/badge/Pug-A86454.svg?style=flat&logo=Pug&logoColor=white) ![.env](https://img.shields.io/badge/.ENV-ECD53F.svg?style=flat&logo=dotenv&logoColor=black) ![JS](https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=flat&logo=JavaScript&logoColor=black) ![nodemon](https://img.shields.io/badge/Nodemon-76D04B.svg?style=flat&logo=Nodemon&logoColor=white) ![swiper](https://img.shields.io/badge/Swiper-6332F6.svg?style=flat&logo=Swiper&logoColor=white)  </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Express-000000.svg?style=flat&logo=Express&logoColor=white" />
+  <img src="https://img.shields.io/badge/JSON-000000.svg?style=flat&logo=JSON&logoColor=white" />
+  <img src="https://img.shields.io/badge/Markdown-000000.svg?style=flat&logo=Markdown&logoColor=white" />
+  <img src="https://img.shields.io/badge/npm-CB3837.svg?style=flat&logo=npm&logoColor=white" />
+  <img src="https://img.shields.io/badge/Pug-A86454.svg?style=flat&logo=Pug&logoColor=white" />
+  <img src="https://img.shields.io/badge/.ENV-ECD53F.svg?style=flat&logo=dotenv&logoColor=black" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E.svg?style=flat&logo=JavaScript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Nodemon-76D04B.svg?style=flat&logo=Nodemon&logoColor=white" />
+  <img src="https://img.shields.io/badge/Swiper-6332F6.svg?style=flat&logo=Swiper&logoColor=white" />
+</p>
 
 ## 📋 Table of Contents
 
